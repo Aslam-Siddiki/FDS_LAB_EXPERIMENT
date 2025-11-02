@@ -1,0 +1,11 @@
+student_id,Name,Department,Year,GPA,Email,Phone_No,Attendance_Percentage
+101,Aslam,CSE,1,8.1,aslam@gmail.com,9825433640,85
+102,Alam,Bio.Med,2,8.2,alam@gmail.com,8188836253,84
+103,Salim,Education,3,8.5,salim@gmail.com,9843967515,90
+104,Afroj,Mathematics,4,8.6,afroj@gmail.com,9811951800,94
+105,firoj,AIDS,3,9.0,firoj@gmail.com,9832067515,78
+106,Saharoz,AI/ML,2,7.5,saharoz@gmail.com,9847021971,50
+107,Sufi,B.tech,1,4.5,sufi@gmail.com,9854233200,75
+108,Abdul,MBA,4,6.0,abdul@gmail.com,9825456789,80
+109,Aftab,Account,3,7.0,aftab@gmail.com,9825443790,99
+110,Amir,Finance,2,8.0,amir@gmail.com,9825680320,100
